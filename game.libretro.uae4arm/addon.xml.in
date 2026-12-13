@@ -26,6 +26,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Commodore - Amiga (UAE4ARM)</summary>
 		<summary lang="cs_CZ">Commodore - Amiga (UAE4ARM)</summary>
 		<summary lang="da_DK">Commodore - Amiga (UAE4ARM)</summary>
 		<summary lang="en_GB">Commodore - Amiga (UAE4ARM)</summary>
@@ -34,6 +35,7 @@
 		<summary lang="ru_RU">Commodore — Amiga (UAE4ARM)</summary>
 		<summary lang="sv_SE">Commodore - Amiga (UAE4ARM)</summary>
 		<summary lang="zh_CN">Commodore - Amiga (UAE4ARM)</summary>
+		<description lang="ca_ES">UAE són les sigles d&apos;Ubiquitous Amiga Emulator. UAE4ARM està optimitzat per a Android i Raspberry Pi.</description>
 		<description lang="cs_CZ">Zkratka UAE znamená Ubiquitous Amiga Emulator. UAE4ARM je optimalizovaný pro Android a Raspberry Pi.</description>
 		<description lang="da_DK">UAE står for Ubiquitous Amiga Emulator. UAE4ARM er optimeret til Android og Raspberry Pi.</description>
 		<description lang="en_GB">UAE stands for the Ubiquitous Amiga Emulator. UAE4ARM is optimized for Android and the Raspberry Pi.</description>
